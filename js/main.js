@@ -58,6 +58,7 @@ const translations = {
     apps: {
       title: "Explore our other apps",
       campaignLink: "See our three-app collection",
+      catalogLink: "All products and open-source projects",
       lexisprigName: "LexiSprig",
       lexisprigDescription: "Turn everyday scenes into multilingual word cards, short stories, and example sentences.",
       lexisprigLink: "Visit LexiSprig",
@@ -136,6 +137,7 @@ const translations = {
     apps: {
       title: "更多应用",
       campaignLink: "查看三款 App 专题",
+      catalogLink: "全部产品与开源项目",
       lexisprigName: "拾词贴",
       lexisprigDescription: "拍下日常场景，把画面中的事物变成英、日、中文词卡和场景短文，帮你在真实语境中积累表达。",
       lexisprigLink: "访问拾词贴",
