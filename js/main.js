@@ -45,6 +45,14 @@ const translations = {
       p1: "<strong>On-device AI:</strong> After you download Local AI, thinking and rewrites run on your iPhone. Drafts and attachments may sync through iCloud if enabled.",
       p2: "Your voice, your images, and the sparks that are still becoming ideas stay under your control."
     },
+    workflow: {
+      title: "A simple path from a spark to a next step",
+      intro: "InspirationDraft is for capturing and developing an idea at your own pace. A draft can begin with a voice note, a line of text, or a photo.",
+      step1: "Capture first. Create a draft from the thought or image you want to keep; you do not have to finish or organize it before saving.",
+      step2: "Choose whether to use Local AI. After you download the on-device model, ask it to extend a thought, change perspective, make a detail concrete, suggest a next step, or ask a question. You choose what to keep.",
+      step3: "Organize when you are ready. Add a scene category, use Organize Idea to fill in missing details, or add the draft to your follow-up list. Version snapshots let you return to an earlier saved draft.",
+      note: "For image drafts, you can review image analysis, insert useful context, create a sticker, or remove the analysis. The original image and its analysis are separate choices."
+    },
     privacy: {
       title1: "On-device AI, ideas under your control",
       title2: "A quiet creative companion",
@@ -123,6 +131,14 @@ const translations = {
       title: "继续创作<br>也继续保持私密",
       p1: "<strong>设备端 AI：</strong>下载本地 AI 后，思考与改写在 iPhone 上完成。草稿和附件可能按你的 iCloud 设置同步。",
       p2: "你的声音、图片，以及仍在生长中的灵感火花，始终由你掌控。"
+    },
+    workflow: {
+      title: "从一个灵感，到一个下一步",
+      intro: "灵感树洞适合按自己的节奏记录和发展想法。草稿可以从语音、文字或照片开始。",
+      step1: "先记录。把想留下的一句话或图片存成草稿；不用在保存前先写完或整理好。",
+      step2: "再决定是否使用本地 AI。下载设备端模型后，可以请它延展想法、换个角度、把细节说具体、提出下一步，或反问一个问题。保留哪些内容由你决定。",
+      step3: "准备好后再整理。添加场景分类，用“整理想法”补齐缺失信息，或把草稿加入跟进清单。版本快照可让你回到以前保存的草稿。",
+      note: "对于带图片的草稿，你可以查看图片分析、把有用背景插入文档、生成贴纸，或移除分析结果。原图和分析结果可以分别管理。"
     },
     privacy: {
       title1: "本地 AI，灵感由你掌控",
