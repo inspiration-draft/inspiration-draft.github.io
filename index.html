@@ -5,19 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>InspirationDraft — Idea Capture App for iPhone &amp; iPad</title>
-  <meta name="description" content="Capture unfinished ideas on iPhone or iPad, organize them when you're ready, and explore optional on-device AI directions.">
+  <meta name="description" content="Capture ideas as they come, then organize and develop them when you're ready. Optional on-device AI offers creative directions.">
   <link rel="canonical" href="https://inspiration-draft.github.io/">
+  <link rel="alternate" hreflang="en" href="https://inspiration-draft.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://inspiration-draft.github.io/zh-hans/">
+  <link rel="alternate" hreflang="x-default" href="https://inspiration-draft.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="InspirationDraft">
   <meta property="og:url" content="https://inspiration-draft.github.io/">
   <meta property="og:title" content="InspirationDraft — Idea Capture App for iPhone &amp; iPad">
-  <meta property="og:description" content="Capture unfinished ideas on iPhone or iPad, organize them when you're ready, and explore optional on-device AI directions.">
+  <meta property="og:description" content="Capture ideas as they come, then organize and develop them when you're ready. Optional on-device AI offers creative directions.">
   <meta property="og:image" content="https://inspiration-draft.github.io/icons/app_icon.png">
   <meta property="og:image:alt" content="InspirationDraft app icon">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="InspirationDraft — Idea Capture App for iPhone &amp; iPad">
-  <meta name="twitter:description" content="Capture unfinished ideas on iPhone or iPad, organize them when you're ready, and explore optional on-device AI directions.">
+  <meta name="twitter:description" content="Capture ideas as they come, then organize and develop them when you're ready. Optional on-device AI offers creative directions.">
   <meta name="twitter:image" content="https://inspiration-draft.github.io/icons/app_icon.png">
   <meta name="twitter:image:alt" content="InspirationDraft app icon">
   <script type="application/ld+json">
@@ -50,6 +53,7 @@
     body { padding: 0; margin: 0; width: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--color-bg); color: var(--color-text-primary); line-height: 1.6; }
     .text-gradient { color: var(--id-heading-gradient); -webkit-text-fill-color: currentColor; background: none; }
     nav { display: flex; align-items: center; gap: 0.75rem; width: 100%; padding: 1.25rem 2rem; border-bottom: 1px solid var(--id-line); background: var(--id-nav); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; }
+    nav a.guide-nav-link { color: var(--color-text-primary); text-decoration: none; font-size: 0.95rem; }
     .container { width: 100%; max-width: 1000px; margin: 0 auto; padding: 4rem 2rem; }
     
     /* Hero */
@@ -123,7 +127,10 @@
       <img src="icons/app_icon.png" alt="InspirationDraft Icon" style="width: 32px; height: 32px; border-radius: 8px;">
       <span data-i18n="nav.brand" style="font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em;">InspirationDraft</span>
     </div>
-    <button onclick="toggleLang()" id="lang-btn" style="background:none; border:1px solid var(--color-border); color: var(--color-text-primary); border-radius:12px; padding:4px 12px; cursor:pointer; font-size: 0.9rem;">Chinese</button>
+    <div style="display:flex; align-items:center; gap:1rem;">
+      <a class="guide-nav-link" href="/guides/" data-href-en="/guides/" data-href-zh="/zh-hans/guides/" data-i18n="nav.guides">How-to guides</a>
+      <a id="lang-btn" href="/zh-hans/" hreflang="zh-CN" lang="zh-Hans" style="background:none; border:1px solid var(--color-border); color: var(--color-text-primary); border-radius:12px; padding:4px 12px; cursor:pointer; font-size: 0.9rem; text-decoration:none;">中文</a>
+    </div>
   </nav>
 
   <div class="container">
@@ -254,7 +261,7 @@
   <section class="other-apps-section" aria-labelledby="other-apps-title">
     <div class="other-apps-heading">
       <h2 id="other-apps-title" data-i18n="apps.title">Explore our other apps</h2>
-      <a href="campaign/three-apps/" data-i18n="apps.campaignLink">See the InspirationDraft, Beiwen, and WristMark collection</a>
+      <a href="/campaign/three-apps/en/" data-href-en="/campaign/three-apps/en/" data-href-zh="/campaign/three-apps/" data-i18n="apps.campaignLink">See the InspirationDraft, Beiwen, and WristMark collection</a>
       <a href="https://hddevteam.github.io/" data-href-zh="https://hddevteam.github.io/" data-href-en="https://hddevteam.github.io/en/" data-i18n="apps.catalogLink">All products and open-source projects</a>
     </div>
     <ul class="other-apps-list">
@@ -309,6 +316,14 @@
     </ul>
   </section>
 
+  <section class="other-apps-section" aria-labelledby="guide-section-title">
+    <div class="other-apps-heading">
+      <h2 id="guide-section-title" data-i18n="guides.title">Practical guides</h2>
+      <p data-i18n="guides.intro">Step-by-step help for capturing, developing, and organizing ideas.</p>
+      <a href="/guides/" data-href-en="/guides/" data-href-zh="/zh-hans/guides/" data-i18n="guides.link">Browse InspirationDraft guides</a>
+    </div>
+  </section>
+
   <nav id="hddevteam-cross-promo" data-current="inspirationdraft" data-picks="scriptpace,wristmark,displaypreset" data-lang="en" data-limit="3" aria-label="More tools from HDDevTeam">
     <p>More tools from <a href="https://hddevteam.github.io/en/">HDDevTeam</a>:</p>
     <p><a href="https://scriptpace.github.io/">ScriptPace</a> · <a href="https://wristmark-app.github.io/">WristMark</a> · <a href="https://displayset.github.io/">DisplayPreset</a></p>
@@ -322,7 +337,7 @@
     </div>
     <div style="margin-bottom: 1.5rem;">
       <a href="support.html" data-i18n="footer.support">Support</a>
-      <a href="accessibility.html">Accessibility</a>
+      <a href="accessibility.html" data-i18n="footer.accessibility">Accessibility</a>
       <a href="legal/privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
       <a href="legal/terms.html" data-i18n="footer.terms">Terms of Use</a>
     </div>

@@ -1,7 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://inspiration-draft.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/zh-hans/</loc>
   </url>
   <url>
     <loc>https://inspiration-draft.github.io/support.html</loc>
@@ -17,5 +20,32 @@
   </url>
   <url>
     <loc>https://inspiration-draft.github.io/campaign/three-apps/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/campaign/three-apps/en/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/guides/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/zh-hans/guides/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/guides/local-ai/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/zh-hans/guides/local-ai/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/guides/organize-ideas/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/zh-hans/guides/organize-ideas/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/guides/work-with-images/</loc>
+  </url>
+  <url>
+    <loc>https://inspiration-draft.github.io/zh-hans/guides/work-with-images/</loc>
   </url>
 </urlset>

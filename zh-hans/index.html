@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+ <head>
+  <meta charset="utf-8"/>
+  <base href="/"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="light dark" name="color-scheme"/>
+  <title>
+   灵感树洞 &mdash; iPhone 与 iPad 灵感记录应用
+  </title>
+  <meta content="随手留下灵感，准备好时再整理、继续发展；可选的离线 AI 可在设备端提供思路。" name="description"/>
+  <link href="https://inspiration-draft.github.io/zh-hans/" rel="canonical"/>
+  <link href="https://inspiration-draft.github.io/" hreflang="en" rel="alternate"/>
+  <link href="https://inspiration-draft.github.io/zh-hans/" hreflang="zh-CN" rel="alternate"/>
+  <link href="https://inspiration-draft.github.io/" hreflang="x-default" rel="alternate"/>
+  <meta content="website" property="og:type"/>
+  <meta content="灵感树洞" property="og:site_name"/>
+  <meta content="https://inspiration-draft.github.io/zh-hans/" property="og:url"/>
+  <meta content="灵感树洞 &mdash; iPhone 与 iPad 灵感记录应用" property="og:title"/>
+  <meta content="随手留下灵感，准备好时再整理、继续发展；可选的离线 AI 可在设备端提供思路。" property="og:description"/>
+  <meta content="https://inspiration-draft.github.io/icons/app_icon.png" property="og:image"/>
+  <meta content="灵感树洞应用图标" property="og:image:alt"/>
+  <meta content="zh_CN" property="og:locale"/>
+  <meta content="summary" name="twitter:card"/>
+  <meta content="灵感树洞 &mdash; iPhone 与 iPad 灵感记录应用" name="twitter:title"/>
+  <meta content="随手留下灵感，准备好时再整理、继续发展；可选的离线 AI 可在设备端提供思路。" name="twitter:description"/>
+  <meta content="https://inspiration-draft.github.io/icons/app_icon.png" name="twitter:image"/>
+  <meta content="灵感树洞应用图标" name="twitter:image:alt"/>
+  <script type="application/ld+json">
+   {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://inspiration-draft.github.io/#website",
+      "url": "https://inspiration-draft.github.io/zh-hans/",
+      "name": "灵感树洞"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://inspiration-draft.github.io/#application",
+      "url": "https://inspiration-draft.github.io/zh-hans/",
+      "name": "InspirationDraft",
+      "operatingSystem": "iOS",
+      "description": "随手留下灵感，准备好时再整理、继续发展；可选的离线 AI 可在设备端提供思路。",
+      "downloadUrl": "https://apps.apple.com/app/id6772732983",
+      "image": "https://inspiration-draft.github.io/icons/app_icon.png"
+    }
+  ]
+}
+  </script>
+  <script defer="" src="js/main.js">
+  </script>
+  <link href="css/style.css" rel="stylesheet"/>
+  <style>
+   *, *::before, *::after { box-sizing: border-box; }
+    body { padding: 0; margin: 0; width: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--color-bg); color: var(--color-text-primary); line-height: 1.6; }
+    .text-gradient { color: var(--id-heading-gradient); -webkit-text-fill-color: currentColor; background: none; }
+    nav { display: flex; align-items: center; gap: 0.75rem; width: 100%; padding: 1.25rem 2rem; border-bottom: 1px solid var(--id-line); background: var(--id-nav); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; }
+    nav a.guide-nav-link { color: var(--color-text-primary); text-decoration: none; font-size: 0.95rem; }
+    .container { width: 100%; max-width: 1000px; margin: 0 auto; padding: 4rem 2rem; }
+
+    /* Hero */
+    .hero { display: flex; align-items: center; gap: 4rem; margin-bottom: 6rem; }
+    .hero-text { flex: 1; min-width: 0; }
+    .hero h1 { font-size: 3.5rem; margin-bottom: 1.5rem; line-height: 1.1; letter-spacing: -0.02em; }
+    .hero p { font-size: 1.2rem; color: var(--color-text-secondary); margin-bottom: 2rem; }
+
+    .hero-visual { flex: 1; min-width: 0; display: flex; justify-content: center; }
+    .screenshot-frame {
+        width: min(100%, 320px);
+        aspect-ratio: 1320 / 2868;
+        border-radius: 30px;
+        overflow: hidden;
+        background: var(--color-surface);
+        box-shadow: var(--id-screenshot-shadow);
+    }
+    .screenshot-frame img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Feature Rows */
+    .feature-row { display: flex; align-items: center; gap: 4rem; margin-bottom: 8rem; }
+    .feature-row:nth-child(even) { flex-direction: row-reverse; }
+    .feature-text { flex: 1; min-width: 0; }
+    .feature-text h2 { font-size: 2rem; margin-bottom: 1rem; line-height: 1.25; }
+    .feature-text p { font-size: 1.1rem; color: var(--color-text-secondary); }
+    .feature-visual { flex: 1; min-width: 0; display: flex; justify-content: center; width: 100%; }
+    .feature-visual img.screenshot { width: 100%; max-width: 100%; height: 100%; }
+
+    .methods-list { list-style: none; padding: 0; margin-top: 1.5rem; }
+    .methods-list li { margin-bottom: 1rem; padding-left: 1.5rem; position: relative; color: var(--id-subtle); }
+    .methods-list li::before { content: "•"; color: var(--color-accent); position: absolute; left: 0; font-weight: bold; }
+
+    .privacy-section { background: var(--id-privacy-surface); border-radius: 24px; padding: 3.5rem 3rem; text-align: center; margin-bottom: 4rem; }
+    .privacy-section h2 { margin-top: 0; font-size: 2rem; }
+
+    footer { text-align: center; padding: 2rem; opacity: 0.5; font-size: 0.9rem; border-top: 1px solid var(--id-line); }
+    footer a { color: var(--color-text-primary); margin: 0 1rem; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    footer img { max-width: 100%; height: auto; }
+
+    @media (max-width: 1024px) {
+        nav { position: static; top: auto; }
+        .hero::before { width: calc(100% - 44px); }
+    }
+
+    @media (max-width: 768px) {
+        .container { padding: 3rem 1rem; }
+        .hero, .feature-row, .feature-row:nth-child(even) { flex-direction: column; text-align: center; gap: 3rem; margin-bottom: 5rem; }
+        .hero { padding: 0; }
+        .hero, .feature-row { width: 100%; }
+        .hero-text, .feature-text, .hero-visual, .feature-visual { width: 100%; }
+        .screenshot-frame { width: min(100%, 320px); }
+        .hero h1 { font-size: 2.5rem; }
+        .methods-list li { text-align: left; }
+    }
+  </style>
+  <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+  <meta content="MsABpYk28iS9AmftrLQE2RpmlSaZcOFVWwh1-s5Cs7k" name="google-site-verification"/>
+  <meta content="1291839334BA1672DC26E8190052CEB3" name="msvalidate.01"/>
+ </head>
+ <body>
+  <nav id="site-nav" style="justify-content: space-between;">
+   <div style="display:flex; align-items:center; gap:0.75rem;">
+    <img alt="灵感树洞图标" src="icons/app_icon.png" style="width: 32px; height: 32px; border-radius: 8px;"/>
+    <span data-i18n="nav.brand" style="font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em;">
+     灵感树洞
+    </span>
+   </div>
+   <div style="display:flex; align-items:center; gap:1rem;">
+    <a class="guide-nav-link" data-href-en="/guides/" data-href-zh="/zh-hans/guides/" data-i18n="nav.guides" href="/zh-hans/guides/">
+     使用指南
+    </a>
+    <a href="/" hreflang="en" id="lang-btn" lang="en" style="background:none; border:1px solid var(--color-border); color: var(--color-text-primary); border-radius:12px; padding:4px 12px; cursor:pointer; font-size: 0.9rem; text-decoration:none;">
+     English
+    </a>
+   </div>
+  </nav>
+  <div class="container">
+   <!-- Hero Section -->
+   <section class="hero">
+    <div class="hero-text">
+     <div data-i18n="hero.badge" style="display:inline-block; border: 1px solid var(--color-border); border-radius: 20px; padding: 0.3rem 0.8rem; font-size: 0.8rem; margin-bottom: 1rem; color: var(--id-muted);">
+      iOS 现已推出
+     </div>
+     <h1 class="text-gradient" data-i18n="hero.title">
+      先留住灵感别让它一闪而过
+     </h1>
+     <p data-i18n="hero.p1">
+      一句语音、一段文字，或一张随手拍下的照片，都可以成为一个想法的起点。先把它留下，再继续生活。
+     </p>
+     <p data-i18n="hero.p2">
+      灵感树洞帮你留住这一刻的火花，等你准备好时，再让它慢慢长成想法。
+     </p>
+     <a href="https://apps.apple.com/app/id6772732983" rel="noopener" style="display:inline-block; margin-top: 1rem;" target="_blank">
+      <img alt="在 App Store 下载" id="app-store-badge" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/zh-cn?size=250x83" style="height: 44px;"/>
+     </a>
+    </div>
+    <div class="hero-visual">
+     <div class="screenshot-frame">
+      <img alt="灵感树洞 iPhone 应用界面截图" class="screenshot fancy-screenshot" data-screenshot="1" fetchpriority="high" src="appstore/inspirationdraft-fancy-screenshots/output/zh-Hans/iphone-6.9-01.png"/>
+     </div>
+    </div>
+   </section>
+   <!-- Feature 1: Offline AI creative methods -->
+   <section class="feature-row">
+    <div class="feature-text">
+     <h2 data-i18n="feature1.title">
+      当灵感需要一点空间让离线 AI 打开一扇门
+     </h2>
+     <p data-i18n="feature1.p1">
+      当第一个念头还没有完成，可以用五种温和的方式继续创作。离线 AI 提供方向，但不会替你写出答案。
+     </p>
+     <ul class="methods-list">
+      <li data-i18n="feature1.m1">
+       <strong>
+        延展：
+       </strong>
+      </li>
+      <li data-i18n="feature1.m2">
+       <strong>
+        换角度：
+       </strong>
+      </li>
+      <li data-i18n="feature1.m3">
+       <strong>
+        具体化：
+       </strong>
+      </li>
+      <li data-i18n="feature1.m4">
+       <strong>
+        下一步：
+       </strong>
+      </li>
+      <li data-i18n="feature1.m5">
+       <strong>
+        反问：
+       </strong>
+      </li>
+     </ul>
+     <p data-i18n="feature1.p2">
+      模型帮助你找到继续向前的路径，而灵感、选择和最终方向始终属于你。
+     </p>
+    </div>
+    <div class="feature-visual">
+     <div class="screenshot-frame">
+      <img alt="灵感树洞 iPhone 应用界面截图" class="screenshot fancy-screenshot" data-screenshot="2" loading="lazy" src="appstore/inspirationdraft-fancy-screenshots/output/zh-Hans/iphone-6.9-02.png"/>
+     </div>
+    </div>
+   </section>
+   <!-- Feature 2: Material menu actions -->
+   <section class="feature-row">
+    <div class="feature-text">
+     <h2 data-i18n="feature2.title">
+      让离线 AI理解图片内容
+     </h2>
+     <p data-i18n="feature2.p1">
+      启用本地 AI 后，图片分析在设备端完成。若开启 iCloud，附件可能通过 iCloud 同步。
+     </p>
+     <ul class="methods-list">
+      <li data-i18n="feature2.m1">
+       <strong>
+        获取图片内容：
+       </strong>
+      </li>
+      <li data-i18n="feature2.m2">
+       <strong>
+        插入到文档：
+       </strong>
+      </li>
+      <li data-i18n="feature2.m3">
+       <strong>
+        生成贴纸：
+       </strong>
+      </li>
+      <li data-i18n="feature2.m4">
+       <strong>
+        删除分析结果：
+       </strong>
+      </li>
+      <li data-i18n="feature2.m5">
+       <strong>
+        取消封面：
+       </strong>
+      </li>
+      <li data-i18n="feature2.m6">
+       <strong>
+        删除附件：
+       </strong>
+      </li>
+     </ul>
+    </div>
+    <div class="feature-visual">
+     <div class="screenshot-frame">
+      <img alt="灵感树洞 iPhone 应用界面截图" class="screenshot fancy-screenshot" data-screenshot="3" loading="lazy" src="appstore/inspirationdraft-fancy-screenshots/output/zh-Hans/iphone-6.9-03.png"/>
+     </div>
+    </div>
+   </section>
+   <!-- Feature 3: Offline AI rewrite -->
+   <section class="feature-row">
+    <div class="feature-text">
+     <h2 data-i18n="feature3.title">
+      给想法一点空间让它继续生长
+     </h2>
+     <p data-i18n="feature3.p1">
+      当一闪而过的灵感准备好了，可以尝试不同的改写方向，只保留真正适合你的版本。离线 AI 帮助展开想法，但不会替代它的起点。
+     </p>
+     <p data-i18n="feature3.p2">
+      火花来自你，接下来往哪里走也由你决定。
+     </p>
+    </div>
+    <div class="feature-visual">
+     <div class="screenshot-frame">
+      <img alt="灵感树洞 iPhone 应用界面截图" class="screenshot fancy-screenshot" data-screenshot="4" loading="lazy" src="appstore/inspirationdraft-fancy-screenshots/output/zh-Hans/iphone-6.9-04.png"/>
+     </div>
+    </div>
+   </section>
+   <!-- Feature 4: Settings and control -->
+   <section class="feature-row">
+    <div class="feature-text">
+     <h2 data-i18n="feature4.title">
+      你决定离线 AI帮到哪一步
+     </h2>
+     <p data-i18n="feature4.p1">
+      你可以决定离线 AI 只生成标题，还是进一步管理标签、识别场景、给出建议，并在需要时帮助整理和展开灵感。
+     </p>
+     <p data-i18n="feature4.p2">
+      从记录、整理到继续创作，边界由你设定。
+     </p>
+    </div>
+    <div class="feature-visual">
+     <div class="screenshot-frame">
+      <img alt="灵感树洞 iPhone 应用界面截图" class="screenshot fancy-screenshot" data-screenshot="5" loading="lazy" src="appstore/inspirationdraft-fancy-screenshots/output/zh-Hans/iphone-6.9-05.png"/>
+     </div>
+    </div>
+   </section>
+   <!-- Feature 5: Private offline AI -->
+   <section class="feature-row">
+    <div class="feature-text">
+     <h2 data-i18n="feature5.title">
+      继续创作也继续保持私密
+     </h2>
+     <p data-i18n="feature5.p1">
+      <strong>
+       设备端 AI：
+      </strong>
+     </p>
+     <p data-i18n="feature5.p2">
+      你的声音、图片，以及仍在生长中的灵感火花，始终由你掌控。
+     </p>
+    </div>
+    <div class="feature-visual">
+     <div class="screenshot-frame">
+      <img alt="灵感树洞 iPhone 应用界面截图" class="screenshot fancy-screenshot" data-screenshot="6" loading="lazy" src="appstore/inspirationdraft-fancy-screenshots/output/zh-Hans/iphone-6.9-06.png"/>
+     </div>
+    </div>
+   </section>
+   <section aria-labelledby="workflow-guide-title" class="feature-row">
+    <div class="feature-text">
+     <h2 data-i18n="workflow.title" id="workflow-guide-title">
+      从一个灵感，到一个下一步
+     </h2>
+     <p data-i18n="workflow.intro">
+      灵感树洞适合按自己的节奏记录和发展想法。草稿可以从语音、文字或照片开始。
+     </p>
+     <p data-i18n="workflow.step1">
+      先记录。把想留下的一句话或图片存成草稿；不用在保存前先写完或整理好。
+     </p>
+     <p data-i18n="workflow.step2">
+      再决定是否使用本地 AI。下载设备端模型后，可以请它延展想法、换个角度、把细节说具体、提出下一步，或反问一个问题。保留哪些内容由你决定。
+     </p>
+     <p data-i18n="workflow.step3">
+      准备好后再整理。添加场景分类，用&ldquo;整理想法&rdquo;补齐缺失信息，或把草稿加入跟进清单。版本快照可让你回到以前保存的草稿。
+     </p>
+     <p data-i18n="workflow.note">
+      对于带图片的草稿，你可以查看图片分析、把有用背景插入文档、生成贴纸，或移除分析结果。原图和分析结果可以分别管理。
+     </p>
+    </div>
+   </section>
+   <!-- Privacy Section -->
+   <section class="privacy-section">
+    <h2 class="text-gradient" data-i18n="privacy.title1" style="margin-bottom: 1rem; display:inline-block;">
+     本地 AI，灵感由你掌控
+    </h2>
+    <h3 data-i18n="privacy.title2">
+     沉默的创作伙伴
+    </h3>
+    <p data-i18n="privacy.p1" style="color: var(--color-text-secondary); max-width: 650px; margin: 1.5rem auto 0; font-size: 1.1rem; line-height: 1.8;">
+     灵感树洞是给那些想要帮助、又不想交出作者感的人准备的。 无需注册账号，也不使用第三方追踪 SDK。若开启 iCloud，草稿和附件可能通过个人 iCloud 账户同步。
+    </p>
+   </section>
+  </div>
+  <section aria-labelledby="other-apps-title" class="other-apps-section">
+   <div class="other-apps-heading">
+    <h2 data-i18n="apps.title" id="other-apps-title">
+     更多应用
+    </h2>
+    <a data-href-en="/campaign/three-apps/en/" data-href-zh="/campaign/three-apps/" data-i18n="apps.campaignLink" href="/campaign/three-apps/">
+     查看三款 App 专题
+    </a>
+    <a data-href-en="https://hddevteam.github.io/en/" data-href-zh="https://hddevteam.github.io/" data-i18n="apps.catalogLink" href="https://hddevteam.github.io/">
+     全部产品与开源项目
+    </a>
+   </div>
+   <ul class="other-apps-list">
+    <li class="other-app-item">
+     <div class="other-app-item-heading">
+      <img alt="" class="other-app-icon" decoding="async" height="56" loading="lazy" src="/app-icons/lexisprig.png" width="56"/>
+      <h3 data-i18n="apps.lexisprigName">
+       拾词贴
+      </h3>
+     </div>
+     <p data-i18n="apps.lexisprigDescription">
+      拍下日常场景，把画面中的事物变成英、日、中文词卡和场景短文，帮你在真实语境中积累表达。
+     </p>
+     <a data-i18n="apps.lexisprigLink" href="https://lexisprig-app.github.io/">
+      访问拾词贴
+     </a>
+    </li>
+    <li class="other-app-item">
+     <div class="other-app-item-heading">
+      <img alt="" class="other-app-icon" decoding="async" height="56" loading="lazy" src="/app-icons/displaypreset.png" width="56"/>
+      <h3 data-i18n="apps.displayPresetName">
+       DisplayPreset
+      </h3>
+     </div>
+     <p data-i18n="apps.displayPresetDescription">
+      在 macOS 本机保存并一键恢复已连接显示器的配置。
+     </p>
+     <a data-href-en="https://displayset.github.io/" data-href-zh="https://displayset.github.io/zh-hans.html" data-i18n="apps.displayPresetLink" href="https://displayset.github.io/zh-hans.html">
+      访问 DisplayPreset
+     </a>
+    </li>
+    <li class="other-app-item">
+     <div class="other-app-item-heading">
+      <img alt="" class="other-app-icon" decoding="async" height="56" loading="lazy" src="/app-icons/displaypilot.png" width="56"/>
+      <h3 data-i18n="apps.displayPilotName">
+       DisplayPilot
+      </h3>
+     </div>
+     <p data-i18n="apps.displayPilotDescription">
+      macOS 窗口布局与应用工作集工具，可保存并恢复多屏窗口环境。
+     </p>
+     <a data-href-en="https://displayset.github.io/displaypilot.html" data-href-zh="https://displayset.github.io/zh-hans-displaypilot.html" data-i18n="apps.displayPilotLink" href="https://displayset.github.io/zh-hans-displaypilot.html">
+      访问 DisplayPilot
+     </a>
+    </li>
+    <li class="other-app-item">
+     <div class="other-app-item-heading">
+      <img alt="" class="other-app-icon" decoding="async" height="56" loading="lazy" src="/app-icons/scriptpace.png" width="56"/>
+      <h3 data-i18n="apps.scriptPaceName">
+       稿随
+      </h3>
+     </div>
+     <p data-i18n="apps.scriptPaceDescription">
+      本地优先的 Mac 语音跟随提词器，支持 iPhone 排练和 Apple Watch 遥控。
+     </p>
+     <a data-i18n="apps.scriptPaceLink" href="https://scriptpace.github.io/">
+      访问稿随
+     </a>
+    </li>
+    <li class="other-app-item">
+     <div class="other-app-item-heading">
+      <img alt="" class="other-app-icon" decoding="async" height="56" loading="lazy" src="/app-icons/beiwen.png" width="56"/>
+      <h3 data-i18n="apps.beiwenName">
+       备问
+      </h3>
+     </div>
+     <p data-i18n="apps.beiwenDescription">
+      离线优先的应急 AI 助理，可用本地模型进行问答、翻译和图片线索参考。
+     </p>
+     <a data-i18n="apps.beiwenLink" href="https://beiwen-app.github.io/">
+      访问备问
+     </a>
+    </li>
+    <li class="other-app-item">
+     <div class="other-app-item-heading">
+      <img alt="" class="other-app-icon" decoding="async" height="56" loading="lazy" src="/app-icons/wristmark.svg" width="56"/>
+      <h3 data-i18n="apps.wristMarkName">
+       时扣
+      </h3>
+     </div>
+     <p data-i18n="apps.wristMarkDescription">
+      面向 iPhone 与智能手表的私密会议助手，支持抬腕录音、标记重点、本地离线转写，并把纪要整理为提醒与日历草稿。
+     </p>
+     <a data-i18n="apps.wristMarkLink" href="https://wristmark-app.github.io/">
+      访问时扣
+     </a>
+    </li>
+   </ul>
+  </section>
+  <section aria-labelledby="guide-section-title" class="other-apps-section">
+   <div class="other-apps-heading">
+    <h2 data-i18n="guides.title" id="guide-section-title">
+     实用指南
+    </h2>
+    <p data-i18n="guides.intro">
+     从记录、发展到整理想法，一步步了解灵感树洞的用法。
+    </p>
+    <a data-href-en="/guides/" data-href-zh="/zh-hans/guides/" data-i18n="guides.link" href="/zh-hans/guides/">
+     浏览灵感树洞使用指南
+    </a>
+   </div>
+  </section>
+  <nav aria-label="More tools from HDDevTeam" data-current="inspirationdraft" data-lang="zh" data-limit="3" data-picks="scriptpace,wristmark,displaypreset" id="hddevteam-cross-promo">
+   <p>
+    More tools from
+    <a href="https://hddevteam.github.io/en/">
+     HDDevTeam
+    </a>
+    :
+   </p>
+   <p>
+    <a href="https://scriptpace.github.io/">
+     ScriptPace
+    </a>
+    &middot;
+    <a href="https://wristmark-app.github.io/">
+     WristMark
+    </a>
+    &middot;
+    <a href="https://displayset.github.io/">
+     DisplayPreset
+    </a>
+   </p>
+  </nav>
+  <script defer="" src="https://hddevteam.github.io/assets/js/cross-promo.js">
+  </script>
+  <footer>
+   <div style="margin-bottom: 1.5rem;">
+    <a href="https://smollaunch.com" rel="noopener" target="_blank">
+     <img alt="InspirationDraft &mdash; Launching on Smol Launch" height="60" loading="lazy" src="https://smollaunch.com/badges/launching.svg" width="250"/>
+    </a>
+   </div>
+   <div style="margin-bottom: 1.5rem;">
+    <a data-i18n="footer.support" href="support.html">
+     应用支持
+    </a>
+    <a data-i18n="footer.accessibility" href="accessibility.html">
+     无障碍
+    </a>
+    <a data-i18n="footer.privacy" href="legal/privacy.html">
+     隐私政策
+    </a>
+    <a data-i18n="footer.terms" href="legal/terms.html">
+     使用条款
+    </a>
+   </div>
+   <div>
+    &copy; 2026 InspirationDraft. All rights reserved.
+   </div>
+  </footer>
+ </body>
+</html>

@@ -3,6 +3,7 @@ const translations = {
   en: {
     nav: {
       brand: "InspirationDraft",
+      guides: "How-to guides",
     },
     hero: {
       badge: "Available on iOS",
@@ -58,8 +59,14 @@ const translations = {
       title2: "A quiet creative companion",
       p1: "InspirationDraft is designed for people who want help without surrendering authorship. <strong>Suggestions and rewrites run on your device after you download Local AI.</strong> No app account or third-party tracking SDKs. Drafts and attachments may sync through your iCloud account if enabled."
     },
+    guides: {
+      title: "Practical guides",
+      intro: "Step-by-step help for capturing, developing, and organizing ideas.",
+      link: "Browse InspirationDraft guides"
+    },
     footer: {
       support: "Support",
+      accessibility: "Accessibility",
       privacy: "Privacy Policy",
       terms: "Terms of Use"
     },
@@ -90,6 +97,7 @@ const translations = {
   zh: {
     nav: {
       brand: "灵感树洞",
+      guides: "使用指南",
     },
     hero: {
       badge: "iOS 现已推出",
@@ -145,8 +153,14 @@ const translations = {
       title2: "沉默的创作伙伴",
       p1: "灵感树洞是给那些想要帮助、又不想交出作者感的人准备的。<strong>下载本地 AI 后，建议和改写在设备端完成。</strong> 无需注册账号，也不使用第三方追踪 SDK。若开启 iCloud，草稿和附件可能通过个人 iCloud 账户同步。"
     },
+    guides: {
+      title: "实用指南",
+      intro: "从记录、发展到整理想法，一步步了解灵感树洞的用法。",
+      link: "浏览灵感树洞使用指南"
+    },
     footer: {
       support: "应用支持",
+      accessibility: "无障碍",
       privacy: "隐私政策",
       terms: "使用条款"
     },
@@ -176,18 +190,18 @@ const translations = {
   }
 };
 
-let currentLang = navigator.language.startsWith('zh') ? 'zh' : 'en';
+let currentLang = document.documentElement.lang.toLowerCase().startsWith('zh') ? 'zh' : 'en';
 
 const pageMeta = {
   zh: {
-    title: "灵感树洞 — 每一个想法，都值得生根发芽",
+    title: "灵感树洞 — iPhone 与 iPad 灵感记录应用",
     description: "随手留下灵感，准备好时再整理、继续发展；可选的离线 AI 可在设备端提供思路。",
     locale: "zh_CN",
     siteName: "灵感树洞",
     imageAlt: "灵感树洞应用图标"
   },
   en: {
-    title: "InspirationDraft — Every idea deserves to grow",
+    title: "InspirationDraft — Idea Capture App for iPhone & iPad",
     description: "Capture ideas as they come, then organize and develop them when you're ready. Optional on-device AI offers creative directions.",
     locale: "en_US",
     siteName: "InspirationDraft",
@@ -205,16 +219,6 @@ const screenshotLocaleFolders = {
   zh: "zh-Hans",
   en: "en"
 };
-
-function toggleLang() {
-  currentLang = currentLang === 'zh' ? 'en' : 'zh';
-  document.getElementById('lang-btn').innerText = currentLang === 'zh' ? 'English' : 'Chinese';
-  document.documentElement.lang = currentLang === 'zh' ? 'zh-Hans' : 'en';
-  applyTranslations();
-  updateMeta();
-  updateBadge();
-  updateScreenshots();
-}
 
 function applyTranslations() {
   const elements = document.querySelectorAll('[data-i18n]');
