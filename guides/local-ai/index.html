@@ -110,9 +110,31 @@
        If the download fails, check the connection and available storage, then try again.
       </li>
       <li>
-       After the model is ready, the AI thinking and rewrite actions run on the device and do not need an internet connection.
+       When a local route is selected and the local model is ready, AI thinking and rewrite actions run on the device without an internet connection. If a cloud route is selected, or cloud backup is enabled and local processing fails, the relevant audio or text may be sent to the selected service.
       </li>
      </ol>
+    </section>
+    <section>
+     <h2>
+      Example: check Speech and Text routes before going offline
+     </h2>
+     <p>
+      Before a trip, open <strong>Settings &rarr; AI Models &rarr; Cloud AI Services</strong> and check the two independent priority settings: <strong>Voice Transcription</strong> and <strong>Text Processing</strong>.
+     </p>
+     <ol class="steps">
+      <li>
+       If you want those two capabilities to avoid cloud services, choose <strong>Local first</strong> for each setting and turn off <strong>Allow cloud backup</strong>.
+      </li>
+      <li>
+       Confirm the local resources show as ready before you lose connectivity, then test offline with a short voice recording and a brief text rewrite.
+      </li>
+     </ol>
+     <p>
+      If either setting uses <strong>Cloud first</strong>, or if <strong>Allow cloud backup</strong> is turned on and local processing fails, the corresponding recording or text may be sent to the selected service.
+     </p>
+     <p>
+      These settings govern only <strong>Voice Transcription</strong> and <strong>Text Processing</strong>. They do not govern separate image generation features or iCloud sync, and do not mean all app features work offline.
+     </p>
     </section>
     <aside class="note">
      The initial model download needs internet and free storage. The model is optional; you can capture and organize ideas without using it.

@@ -38,13 +38,14 @@
     <a href="../index.html" style="text-decoration:none;">&larr; Back to Home</a>
   </div>
   <h1>Privacy Policy</h1>
-  <p><strong>Last Updated: October 7, 2026</strong></p>
+  <p><strong>Last Updated: December 27, 2026</strong></p>
 
   <h2>1. Draft Storage</h2>
   <p>InspirationDraft ("the App") is built on the foundation of privacy. We do not collect, transmit, or store your drafts, notes, or ideas on our servers. Drafts are stored locally on your device. If iCloud Drive is enabled, drafts and related attachments may sync to your personal iCloud account through Apple's infrastructure. We do not operate user accounts or a backend service for storing draft content.</p>
 
-  <h2>2. Optional Local AI Model Download</h2>
-  <p>InspirationDraft offers an optional on-device AI feature. After you download the Local AI model, all AI thinking and rewrite actions run entirely on your device — no internet connection is required for inference, and no draft content is sent to any server for AI processing.</p>
+  <h2>2. Local AI Model and Optional Cloud AI Routing</h2>
+  <p>InspirationDraft offers an optional on-device AI feature. For the two configurable routes (<strong>Speech Transcription</strong> and <strong>Text Processing</strong>), when a local route is used and the required local model or resources are ready, supported tasks run on your device — no internet connection is required for inference on those supported local tasks.</p>
+  <p>In <strong>Settings &rarr; AI Models &rarr; Cloud AI Services</strong>, <strong>Voice Transcription</strong> and <strong>Text Processing</strong> have independent priority controls: <strong>Local first</strong>, <strong>Cloud first</strong>, and <strong>Allow cloud backup</strong>. For these two capabilities, selecting <strong>Local first</strong> with <strong>Allow cloud backup</strong> turned off means the supported transcription and text-processing tasks are processed locally and their recording or text is not sent to a cloud AI provider by these routes. These settings do not govern separate image generation or iCloud sync. If you choose <strong>Cloud first</strong>, or enable <strong>Allow cloud backup</strong> and local processing fails, the App may send task data directly to the provider URL you selected, including the audio recording and any optional contextual terms you configured for cloud speech transcription, and the task prompt and relevant text (for example, for polish, title suggestions, rewrites, tags, or scene recognition) for cloud text processing. This optional cloud AI routing path is separate from draft storage and iCloud sync in Section 1 — InspirationDraft still does not operate a backend service for storing your drafts. Data sent to a selected third-party service is governed by that provider's own privacy policy.</p>
   <p>The model download requires an internet connection, may be large, and is stored on your device until you remove it or delete the app. The download host or content delivery network may process standard network request information (such as IP address, request time, user agent, and file version) as needed to deliver the model and maintain security and reliability.</p>
 
   <h2>3. iCloud Sync</h2>
