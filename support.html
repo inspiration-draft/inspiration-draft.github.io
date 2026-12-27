@@ -41,15 +41,16 @@
   <p>Need help with InspirationDraft? Contact us at <a href="mailto:breet.jia@gmail.com">breet.jia@gmail.com</a>.</p>
 
   <h2>Local AI Model Download</h2>
-  <p>The on-device AI model is optional. To enable all five thinking methods and rewrite features offline, open Settings in InspirationDraft, tap Download Local AI Model, and wait until the status shows ready. The initial download requires an internet connection and sufficient free storage.</p>
+  <p>The on-device AI model is optional. To use the five thinking methods and rewrite features on-device, open Settings in InspirationDraft, tap Download Local AI Model, and wait until the status shows ready. The initial download requires an internet connection and sufficient free storage.</p>
   <ul>
     <li>If the download fails, check your connection, keep the app open, and try again.</li>
     <li>If storage is low, free up device space or remove the model and re-download later.</li>
-    <li>Once installed, all AI thinking and rewrite actions run on-device — no internet required.</li>
+    <li>When a local route is selected and the local model is ready, AI thinking and rewrite actions run on-device without an internet connection.</li>
+    <li>Before going offline, check both independent priorities in <strong>Settings &rarr; AI Models &rarr; Cloud AI Services</strong>: <strong>Voice Transcription</strong> and <strong>Text Processing</strong>. To keep those two capabilities off cloud services, choose <strong>Local first</strong>, turn off <strong>Allow cloud backup</strong>, confirm local resources are ready, and test offline with a short recording and a brief rewrite. If a setting uses <strong>Cloud first</strong>, or if <strong>Allow cloud backup</strong> is enabled and local processing fails, the corresponding recording or text may be sent to the selected service. These settings apply only to those two capabilities&mdash;they do not govern separate image generation features or iCloud sync, and do not mean all app features work offline.</li>
   </ul>
 
   <h2>Privacy and Data</h2>
-  <p>Your drafts, attached images, derived stickers, and image-analysis results are stored locally and may sync through your iCloud account, depending on your iCloud settings. InspirationDraft does not operate a backend for storing drafts. After you download Local AI, AI features run on your device and do not send draft content to an AI server.</p>
+  <p>Your drafts, attached images, derived stickers, and image-analysis results are stored locally and may sync through your iCloud account, depending on your iCloud settings. InspirationDraft does not operate a backend for storing drafts. With a local route selected and the local model ready, AI features run on your device without sending draft content to an AI server. If you choose a cloud route, or enable cloud backup and local processing fails, the relevant recording or text for that task may be sent to the selected third-party service.</p>
 
   <h2>Images, editing, and export</h2>
   <p>You can preview, rotate, restore, and turn image subjects into stickers inside a draft. Markdown image blocks remain linked to their stored attachments while you edit. Image-rich drafts can be exported as PDF or MHTML with document branding, dates, rounded images, and sticker glow.</p>
